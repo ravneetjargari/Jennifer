@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BLACKLINE PR — Contact</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+
+<body>
+  <div class="stage">
+    <div class="page">
+
+      <!-- HEADER / NAV (matches your site) -->
+      <header class="site-header">
+        <nav class="navbar" aria-label="Primary">
+          <div class="brand">BLACKLINE PR</div>
+
+          <div class="navlinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="inner.html">Portfolio</a>
+            <a href="services.html">Services</a>
+            <a href="inner.html">Blog</a>
+            <a class="active" href="contact.html" aria-current="page">Contact</a>
+          </div>
+
+          <div class="navright" aria-hidden="true">
+            <span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-dot"></span>
+          </div>
+
+          <button class="hamburger" type="button" aria-label="Open menu" data-open-drawer>
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+      </header>
+
+      <!-- HERO -->
+      <section class="inner-hero">
+        <div class="inner-hero-media" aria-hidden="true">
+          <!-- Use your new hi-def webp if you want -->
+          <img src="assets/images/contact-hero.png" alt="">
+          <div class="inner-hero-overlay"></div>
+        </div>
+
+        <div class="inner-hero-content">
+          <div class="kicker">Contact</div>
+          <h1>Let’s Build Something Credible</h1>
+          <p class="hero-lead">
+            Share a few details and I’ll reply within 1–2 business days.
+            If you’re launching something time-sensitive, include your deadline.
+          </p>
+
+          <div class="pillrow" aria-label="Quick details">
+            <span class="pill">PR &amp; Communications</span>
+            <span class="pill">Positioning</span>
+            <span class="pill">Media Training</span>
+            <span class="pill">Reputation</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT GRID -->
+      <section class="section">
+        <div class="contact-grid">
+
+          <!-- FORM CARD -->
+          <div class="contact-card">
+            <div class="smalltitle">Send a Message</div>
+            <h2 class="h2">Inquiry Form</h2>
+            <p class="lead">
+              Tell me what you’re building, where you’re stuck, and what success looks like.
+            </p>
+
+            <!-- Static form (use Formspree / Netlify later if needed) -->
+            <form class="form" action="#" method="post">
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Full Name</label>
+                  <input id="name" name="name" type="text" placeholder="Your name" required>
+                </div>
+
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" placeholder="you@company.com" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="company">Company / Brand</label>
+                  <input id="company" name="company" type="text" placeholder="Brand name">
+                </div>
+
+                <div class="field">
+                  <label for="topic">What do you need?</label>
+                  <select id="topic" name="topic">
+                    <option value="PR Strategy">PR Strategy</option>
+                    <option value="Brand Positioning">Brand Positioning</option>
+                    <option value="Media Training">Media Training</option>
+                    <option value="Executive Comms">Executive Communications</option>
+                    <option value="Reputation Management">Reputation Management</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="budget">Estimated Budget (optional)</label>
+                  <select id="budget" name="budget">
+                    <option value="">Select</option>
+                    <option value="Under 1k">Under $1k</option>
+                    <option value="1k-3k">$1k–$3k</option>
+                    <option value="3k-7k">$3k–$7k</option>
+                    <option value="7k+">$7k+</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="timeline">Timeline (optional)</label>
+                  <input id="timeline" name="timeline" type="text" placeholder="e.g., 2–3 weeks">
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="A quick overview of your goals, audience, and what you’ve tried so far…" required></textarea>
+              </div>
+
+              <button class="btn" type="submit">Send Inquiry</button>
+
+              <p class="form-note">
+                By submitting this form, you agree to be contacted about your inquiry. No spam — ever.
+              </p>
+            </form>
+          </div>
+
+          <!-- INFO CARD -->
+          <aside class="contact-card contact-aside">
+            <div class="smalltitle">Details</div>
+            <h2 class="h2">Contact Information</h2>
+            <p class="lead">
+              Prefer email? That’s perfect. I keep communication clear, concise, and strategic.
+            </p>
+
+            <div class="info-list">
+              <div class="info-item">
+                <div class="info-ico" aria-hidden="true">
+                  <!-- Mail icon -->
+                  <svg viewBox="0 0 24 24" width="22" height="22" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 6h16v12H4V6z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                    <path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Email</strong>
+                  <span>hello@yourdomain.com</span>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-ico" aria-hidden="true">
+                  <!-- Phone icon -->
+                  <svg viewBox="0 0 24 24" width="22" height="22" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8 3h8v18H8V3z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                    <path d="M10 18h4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Phone</strong>
+                  <span>(Optional) +1 (000) 000-0000</span>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-ico" aria-hidden="true">
+                  <!-- Clock icon -->
+                  <svg viewBox="0 0 24 24" width="22" height="22" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                    <path d="M12 8v5l3 2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Response Time</strong>
+                  <span>1–2 business days</span>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-ico" aria-hidden="true">
+                  <!-- Pin icon -->
+                  <svg viewBox="0 0 24 24" width="22" height="22" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 21s6-5 6-10a6 6 0 10-12 0c0 5 6 10 6 10z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                    <circle cx="12" cy="11" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Location</strong>
+                  <span>(Your city) — remote worldwide</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="smalltitle">Before You Hit Send</div>
+            <ul class="bullets">
+              <li>Include your website / brand link (if you have one).</li>
+              <li>Share your deadline and what you need most right now.</li>
+              <li>If it’s urgent, write “URGENT” in the subject line.</li>
+            </ul>
+
+            <a class="btn ghost" href="services.html">View Services</a>
+          </aside>
+
+        </div>
+      </section>
+
+      <!-- FOOTER (matches your site) -->
+      <footer class="footer">
+        <div class="footer-grid">
+          <div>
+            <div class="coltitle">Navigate</div>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="inner.html">Portfolio</a>
+            <a href="services.html">Services</a>
+            <a href="inner.html">Blog</a>
+            <a href="contact.html">Contact</a>
+          </div>
+
+          <div>
+            <div class="coltitle">Contact</div>
+            <p>
+              I’m based in (your city), but work with clients worldwide.<br>
+              hello@yourdomain.com
+            </p>
+          </div>
+
+          <div>
+            <div class="coltitle">Instagram</div>
+            <div class="ig-grid" aria-label="Instagram gallery">
+              <img src="assets/images/footer-1.jpg" alt="">
+              <img src="assets/images/footer-2.jpg" alt="">
+              <img src="assets/images/footer-3.jpg" alt="">
+              <img src="assets/images/footer-4.jpg" alt="">
+              <img src="assets/images/footer-5.jpg" alt="">
+              <img src="assets/images/footer-6.jpg" alt="">
+            </div>
+          </div>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- MOBILE DRAWER -->
+  <div class="drawer" aria-hidden="true">
+    <div class="drawer-panel" role="dialog" aria-label="Menu">
+      <div class="drawer-top">
+        <div class="brand">BLACKLINE PR</div>
+        <button class="drawer-close" type="button" aria-label="Close menu" data-close-drawer>✕</button>
+      </div>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="inner.html">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="inner.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
